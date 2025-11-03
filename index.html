@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Wozney Auto Detailing — Mobile Detailing, Black Hills</title>
+  <meta name="description" content="Mobile interior & exterior car detailing in the Black Hills (WY & SD). Professional mobile service — phone: 307-941-1213" />
+  <link rel="icon" href="data:;base64,iVBORw0KGgo=" />
+  <style>
+    /* Simple, clean, unique styling — single-file */
+    :root{--accent:#0f766e;--dark:#0b1220;--muted:#6b7280;--card:#ffffff}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,'Helvetica Neue',Arial;color:var(--dark);background:linear-gradient(180deg,#f8fafc,white)}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:1100px;margin:0 auto;padding:28px}
+
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+    .brand{display:flex;gap:14px;align-items:center}
+    .logo{width:62px;height:62px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#065f46);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:18px}
+    .nav{display:flex;gap:18px;align-items:center}
+    nav a{padding:8px 12px;border-radius:8px;color:var(--muted)}
+    nav a.cta{background:var(--accent);color:white}
+
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;margin-top:16px}
+    .hero h1{font-size:34px;margin:0 0 8px}
+    .hero p{margin:0 0 18px;color:var(--muted);line-height:1.5}
+    .buttons{display:flex;gap:12px}
+    .btn{padding:12px 16px;border-radius:10px;font-weight:600;cursor:pointer}
+    .btn-primary{background:var(--accent);color:white;border:none}
+    .btn-ghost{background:transparent;border:1px solid #e6eef0;color:var(--dark)}
+
+    .card{background:var(--card);border-radius:12px;box-shadow:0 6px 18px rgba(10,20,30,0.06);padding:18px}
+    .service-list{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:16px}
+    .service{padding:12px;border-radius:10px;border:1px solid #eef2f3}
+
+    .two-col{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:24px}
+    .about p{color:var(--muted)}
+
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+    .gallery img{width:100%;height:120px;object-fit:cover;border-radius:8px}
+
+    footer{margin-top:36px;padding:22px 0;color:var(--muted);font-size:14px}
+
+    /* Contact form */
+    form{display:grid;gap:12px}
+    input,textarea,select{padding:10px;border-radius:8px;border:1px solid #e6eef0;font-size:15px}
+    textarea{min-height:120px}
+
+    /* Responsive */
+    @media (max-width:920px){.hero{grid-template-columns:1fr} .two-col{grid-template-columns:1fr} .service-list{grid-template-columns:1fr}}
+    @media (max-width:420px){.logo{width:52px;height:52px;font-size:16px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">W</div>
+        <div>
+          <div style="font-weight:700">Wozney Auto Detailing</div>
+          <div style="font-size:13px;color:var(--muted)">Mobile detailing — Black Hills, WY & SD</div>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="cta">Book / Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <h1>Mobile car detailing you can trust — Black Hills</h1>
+        <p>Professional interior and exterior detailing brought to your driveway, job, or event. Honest pricing, great attention to detail, and reliable mobile service across the Black Hills region of Wyoming and South Dakota.</p>
+        <div class="buttons">
+          <a class="btn btn-primary" href="tel:+13079411213">Call: (307) 941-1213</a>
+          <a class="btn btn-ghost" href="mailto:dwozney39@gmail.com?subject=Detailing%20Inquiry">Email: dwozney39@gmail.com</a>
+        </div>
+
+        <div style="margin-top:18px;color:var(--muted);font-size:14px">Serving: Black Hills area — Rapid City, Spearfish, Deadwood, Custer, and surrounding towns.</div>
+      </div>
+
+      <aside class="card">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+          <strong>Quick Packages</strong>
+          <small style="color:var(--muted)">Starting prices — call for exact quote</small>
+        </div>
+        <div class="service-list">
+          <div class="service">
+            <strong>Express Wash</strong>
+            <div style="font-size:13px;color:var(--muted)">Exterior wash, tire shine, windows</div>
+            <div style="margin-top:8px;font-weight:700">$25+</div>
+          </div>
+          <div class="service">
+            <strong>Interior Detail</strong>
+            <div style="font-size:13px;color:var(--muted)">Vacuum, wipe, mats, glass</div>
+            <div style="margin-top:8px;font-weight:700">$50+</div>
+          </div>
+          <div class="service">
+            <strong>Full Detail</strong>
+            <div style="font-size:13px;color:var(--muted)">Interior + Exterior deep clean</div>
+            <div style="margin-top:8px;font-weight:700">$120+</div>
+          </div>
+          <div class="service">
+            <strong>Add-ons</strong>
+            <div style="font-size:13px;color:var(--muted)">Headlight restore, engine bay, odor removal</div>
+            <div style="margin-top:8px;font-weight:700">Varies</div>
+          </div>
+        </div>
+
+        <div style="margin-top:12px;font-size:13px;color:var(--muted)">Prices vary by vehicle size & condition. Call for an accurate estimate.</div>
+      </aside>
+    </section>
+
+    <section id="services" class="card" style="margin-top:22px">
+      <h2 style="margin:0 0 8px">Services</h2>
+      <div class="two-col">
+        <div>
+          <h3>Interior Detailing</h3>
+          <p class="about">Full vacuum and shampoo (if requested), wipe down of all surfaces, cleaning of vents and cupholders, fabric or leather treatment, window cleaning, mat cleaning, and deodorizing. We pride ourselves on leaving the interior fresh and restored.</p>
+
+          <h3 style="margin-top:16px">Exterior Detailing</h3>
+          <p class="about">Hand wash, rim and tire care, clay bar (optional), polish/wax (optional), and window cleaning. We use professional-grade products that are effective and safe for your paint.</p>
+
+          <h3 style="margin-top:16px">Special Services</h3>
+          <ul style="margin:8px 0 0 18px;color:var(--muted)">
+            <li>Headlight restoration</li>
+            <li>Engine bay cleaning</li>
+            <li>Odor removal / ozone treatment</li>
+            <li>Ceramic coating (coming soon)</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Gallery</h3>
+          <div class="gallery">
+            <!-- Replace these placeholders with your photos -->
+            <img src="https://via.placeholder.com/400x300?text=Before" alt="before" />
+            <img src="https://via.placeholder.com/400x300?text=After" alt="after" />
+            <img src="https://via.placeholder.com/400x300?text=Interior" alt="interior" />
+          </div>
+
+          <h3 style="margin-top:12px">Why choose Wozney?</h3>
+          <p style="color:var(--muted)">Local, reliable, and careful. As a mobile detailer I bring professional tools, high standards, and personalized service straight to your doorstep.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" style="margin-top:22px">
+      <div class="card">
+        <h2>About Wozney Auto Detailing</h2>
+        <p style="color:var(--muted)">Hello—I'm David Wozney. I run Wozney Auto Detailing as a mobile detailer serving the Black Hills region of Wyoming and South Dakota. I focus on interior and exterior detailing now and will add advanced services like ceramic coatings in the future. My goal is simple: reliable, friendly service with attention to detail.</p>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:22px">
+      <div class="card">
+        <h2>Contact & Booking</h2>
+        <div class="two-col">
+          <div>
+            <p style="margin:0 0 8px">Phone: <a href="tel:+13079411213">(307) 941-1213</a></p>
+            <p style="margin:0 0 8px">Email: <a href="mailto:dwozney39@gmail.com">dwozney39@gmail.com</a></p>
+            <p style="margin:0 0 8px;color:var(--muted)">Service area: Black Hills (Wyoming & South Dakota) — Rapid City, Spearfish, Deadwood, Custer, surrounding towns.</p>
+
+            <h4 style="margin-top:12px">Quick booking</h4>
+            <p style="margin:0 0 12px;color:var(--muted)">Call or email to book. If you prefer an online request, use the form to the right and I will reply.</p>
+
+            <div style="display:flex;gap:8px;margin-top:8px">
+              <a class="btn btn-primary" href="tel:+13079411213">Call Now</a>
+              <a class="btn btn-ghost" href="mailto:dwozney39@gmail.com?subject=Booking%20Request">Email</a>
+            </div>
+          </div>
+
+          <div>
+            <form id="bookingForm" onsubmit="handleSubmit(event)">
+              <input type="text" id="name" placeholder="Your name" required />
+              <input type="tel" id="phone" placeholder="Phone" required />
+              <input type="text" id="location" placeholder="Address or city" required />
+              <select id="service">
+                <option>Interior Detail</option>
+                <option>Exterior Wash</option>
+                <option>Full Detail</option>
+                <option>Other / Add-ons</option>
+              </select>
+              <textarea id="notes" placeholder="Any notes (vehicle type, preferred date, etc.)"></textarea>
+              <button type="submit" class="btn btn-primary">Send Request</button>
+            </form>
+            <div id="formMsg" style="margin-top:10px;color:var(--muted)"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+        <div>© <strong>Wozney Auto Detailing</strong> — Mobile detailing, Black Hills, WY & SD</div>
+        <div style="color:var(--muted)">Phone: <a href="tel:+13079411213">(307) 941-1213</a> • Email: <a href="mailto:dwozney39@gmail.com">dwozney39@gmail.com</a></div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // Simple client-side form that opens the user's mail client with the booking info as a fallback.
+    function handleSubmit(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const location = document.getElementById('location').value.trim();
+      const service = document.getElementById('service').value;
+      const notes = document.getElementById('notes').value.trim();
+
+      const subject = encodeURIComponent('Booking Request: ' + name + ' — ' + service);
+      const body = encodeURIComponent(
+        'Name: ' + name + '\nPhone: ' + phone + '\nLocation: ' + location + '\nService: ' + service + '\nNotes: ' + notes
+      );
+
+      // Try to open the default mail client
+      window.location.href = `mailto:dwozney39@gmail.com?subject=${subject}&body=${body}`;
+      document.getElementById('formMsg').textContent = 'Opening your email client to send the booking. If nothing happened, please call or email directly.';
+    }
+  </script>
+
+  <!-- Instructions:
+    - Replace placeholder images in the Gallery with real before/after photos.
+    - If you want a hosted contact form (no mailto), connect the form to a service like Formspree, Netlify Forms, or your hosting provider.
+    - To embed a Google Map: replace the iframe src with a Maps embed link for your service area.
+    - Save this file as wozney_auto_detailing.html and upload to any static host (Netlify, GitHub Pages, Vercel) or your web host.
+  -->
+</body>
+</html>
